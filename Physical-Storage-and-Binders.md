@@ -4,7 +4,7 @@ One of Bindarr's most distinctive capabilities is tracking the **exact real-worl
 
 ---
 
-## 🗄️ Container Types
+## Container Types
 
 Bindarr supports two primary physical storage paradigms:
 
@@ -15,7 +15,7 @@ Bindarr supports two primary physical storage paradigms:
 
 ---
 
-## 📍 Slot Coordinate System & Positioning
+## Slot Coordinate System & Positioning
 
 Under the hood, Bindarr uses a sparse integer positioning system:
 
@@ -29,7 +29,7 @@ This design allows manual card insertions and re-ordering without requiring bulk
 
 ---
 
-## 🗂️ Sorting Schemes & Rules
+## Sorting Schemes & Rules
 
 When creating or editing a container, you can assign a **Sorting Scheme**:
 
@@ -50,7 +50,7 @@ Containers can also enforce foil separation:
 
 ---
 
-## 📑 Compartment Assignments & Visual Dividers
+## Compartment Assignments & Visual Dividers
 
 For large binders or multi-row boxes, you can map specific criteria directly to specific compartments:
 
@@ -59,7 +59,7 @@ For large binders or multi-row boxes, you can map specific criteria directly to 
 
 ---
 
-## ✋ Arranging & Filing Cards
+## Arranging & Filing Cards
 
 Bindarr provides two distinct interfaces for organizing cards depending on your device:
 
@@ -79,7 +79,7 @@ To avoid conflicting with native page-swipe gestures on smartphones:
 
 ---
 
-## 🔒 Container Capacity & Locking
+## Container Capacity & Locking
 
 - **Capacity Limits**: Each compartment enforces its configured pocket limit (e.g. 9 cards per page). The UI prevents overfilling pockets.
 - **Locked Containers**: You can lock a completed binder or master set to prevent accidental card additions or moves.

@@ -4,7 +4,7 @@ Bindarr provides a clean RESTful API for reading collection metrics, pulling inv
 
 ---
 
-## 🔑 Authentication
+## Authentication
 
 All API requests (except `/api/health` and `/api/shared/:token`) require authentication via an HTTP `Authorization` header:
 
@@ -20,7 +20,7 @@ For external scripts and dashboards, generate a dedicated read-only API key unde
 
 ---
 
-## 📡 Core Endpoints
+## Core Endpoints
 
 ### 1. System Health Check
 
@@ -180,7 +180,7 @@ Public unauthenticated read-only endpoint returning public collection cards for 
 
 ---
 
-## 🚦 HTTP Status Codes
+## HTTP Status Codes
 
 | Status Code | Meaning |
 | :--- | :--- |

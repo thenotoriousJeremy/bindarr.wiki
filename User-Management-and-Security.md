@@ -4,7 +4,7 @@ Bindarr is built from the ground up as a multi-user, self-hosted platform. It en
 
 ---
 
-## 🔐 Authentication Architecture
+## Authentication Architecture
 
 Bindarr uses a database-backed **opaque session token** authentication model rather than stateless JWTs:
 
@@ -15,7 +15,7 @@ Bindarr uses a database-backed **opaque session token** authentication model rat
 
 ---
 
-## 👤 Initial Admin Account Bootstrap
+## Initial Admin Account Bootstrap
 
 On a fresh install with an empty database:
 
@@ -25,26 +25,26 @@ On a fresh install with an empty database:
 
 ---
 
-## 👥 User Roles & Permissions
+## User Roles & Permissions
 
 Bindarr supports two distinct user roles:
 
 | Capability | Standard User (`user`) | Administrator (`admin`) |
 | :--- | :---: | :---: |
-| Manage personal card collection & inventory | ✅ | ✅ |
-| Create binders, boxes & custom sorting rules | ✅ | ✅ |
-| Build & check out deck lists | ✅ | ✅ |
-| Generate read-only personal API keys | ✅ | ✅ |
-| Share collection via public read-only link | ✅ | ✅ |
-| Access Admin Dashboard | ❌ | ✅ |
-| Create, edit, or delete other user accounts | ❌ | ✅ |
-| Trigger automated scan catalog builds | ❌ | ✅ |
-| Create and download database backup snapshots | ❌ | ✅ |
-| Modify global instance settings & registration toggles | ❌ | ✅ |
+| Manage personal card collection & inventory | Yes | Yes |
+| Create binders, boxes & custom sorting rules | Yes | Yes |
+| Build & check out deck lists | Yes | Yes |
+| Generate read-only personal API keys | Yes | Yes |
+| Share collection via public read-only link | Yes | Yes |
+| Access Admin Dashboard | No | Yes |
+| Create, edit, or delete other user accounts | No | Yes |
+| Trigger automated scan catalog builds | No | Yes |
+| Create and download database backup snapshots | No | Yes |
+| Modify global instance settings & registration toggles | No | Yes |
 
 ---
 
-## 🚪 Registration Modes
+## Registration Modes
 
 In the **Admin Panel**, or via the `ALLOW_REGISTRATION` environment variable:
 
@@ -53,7 +53,7 @@ In the **Admin Panel**, or via the `ALLOW_REGISTRATION` environment variable:
 
 ---
 
-## 🌐 Public Read-Only Collection Sharing
+## Public Read-Only Collection Sharing
 
 Each user can optionally generate a public share link to showcase their collection to friends or trading communities without exposing account credentials:
 
@@ -65,7 +65,7 @@ Each user can optionally generate a public share link to showcase their collecti
 
 ---
 
-## 🛡️ Security Controls & Hardening
+## Security Controls & Hardening
 
 - **Helmet & Content Security Policy (CSP)**: Protects against cross-site scripting (XSS), clickjacking, and content sniffing. Card image domains (Scryfall, Pokémon TCG API, TCGCSV) are explicitly allow-listed.
 - **Built-in Rate Limiting**: Protects authentication endpoints (`/api/auth/*`), search queries, and import operations against brute-force attacks.

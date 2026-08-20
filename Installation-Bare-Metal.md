@@ -4,7 +4,7 @@ If you prefer not to use Docker, Bindarr provides prebuilt self-contained server
 
 ---
 
-## 📦 Method 1: Prebuilt Release Binaries
+## Method 1: Prebuilt Release Binaries
 
 Prebuilt binaries bundle Node.js, the backend API server, native image libraries, and the compiled React frontend into a portable archive.
 
@@ -64,7 +64,7 @@ Download the appropriate archive for your operating system from the **[Latest Gi
 
 ---
 
-## 🛠️ Method 2: Running from Source
+## Method 2: Running from Source
 
 Running directly from source requires **Node.js 18.x or higher** and **npm 9.x or higher**.
 
@@ -114,7 +114,7 @@ npm start --workspace=backend
 
 ---
 
-## 🐧 Running as a Linux Systemd Service
+## Running as a Linux Systemd Service
 
 To keep Bindarr running in the background and automatically restart on server reboots, create a `systemd` service unit.
 

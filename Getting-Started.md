@@ -4,7 +4,7 @@ Welcome to Bindarr! This guide walks you through setting up your own Bindarr ser
 
 ---
 
-## 📋 Prerequisites
+## Prerequisites
 
 - **Docker & Docker Compose** (recommended) OR **Node.js 18+** / Prebuilt Binary.
 - A modern web browser with camera support (Chrome, Safari, Firefox, Edge).
@@ -12,7 +12,7 @@ Welcome to Bindarr! This guide walks you through setting up your own Bindarr ser
 
 ---
 
-## ⚡ Step 1: Launch Bindarr with Docker
+## Step 1: Launch Bindarr with Docker
 
 Create a directory on your host machine, create a `docker-compose.yml` file:
 
@@ -41,13 +41,13 @@ Start the container:
 docker compose up -d
 ```
 
-> 💡 **Which port should you use?**
+> **Which port should you use?**
 > - If you are using a reverse proxy (Caddy, Nginx Proxy Manager, Traefik), point your proxy to `http://localhost:3001`.
 > - If you have no proxy and want to scan cards from your phone on your local network, navigate directly to `https://<YOUR-SERVER-IP>:3443`. Modern browsers require HTTPS to grant camera access. Accept the self-signed certificate warning once.
 
 ---
 
-## 🔑 Step 2: First-Time Setup & Admin Account
+## Step 2: First-Time Setup & Admin Account
 
 1. Open your browser and navigate to `http://localhost:3001` (or `https://<YOUR-SERVER-IP>:3443`).
 2. On first launch, Bindarr detects an uninitialized database and displays the **Initial Admin Setup** screen.
@@ -58,7 +58,7 @@ docker compose up -d
 
 ---
 
-## 📷 Step 3: Fetch Scan Models & Build Catalogs
+## Step 3: Fetch Scan Models & Build Catalogs
 
 Bindarr uses lightweight neural networks to detect card boundaries and identify artwork. Because the models are licensed under AGPL-3.0 and Bindarr is MIT, they are downloaded on demand rather than bundled.
 
@@ -89,7 +89,7 @@ To identify cards, the visual embedder needs a catalog of cards to compare again
 
 ---
 
-## 🃏 Step 4: Add Your First Cards
+## Step 4: Add Your First Cards
 
 Navigate to **Add Cards** in the top navigation bar:
 
@@ -99,7 +99,7 @@ Navigate to **Add Cards** in the top navigation bar:
 
 ---
 
-## 📁 Step 5: Create Binders & Organize Storage
+## Step 5: Create Binders & Organize Storage
 
 1. Go to **Storage** (or Containers).
 2. Click **Add Container** and choose between:
@@ -113,7 +113,7 @@ Navigate to **Add Cards** in the top navigation bar:
 
 ---
 
-## 📖 Next Steps
+## Next Steps
 
 - Configure production SSL certificates: **[Reverse Proxy & HTTPS](Reverse-Proxy-and-HTTPS)**
 - Learn how to manage physical deck lists: **[Deck Builder & Checkout](Deck-Builder-and-Checkout)**

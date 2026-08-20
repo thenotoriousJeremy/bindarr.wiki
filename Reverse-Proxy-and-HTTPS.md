@@ -4,7 +4,7 @@ To use the camera scanner from a mobile phone or remote device, **HTTPS is stric
 
 ---
 
-## 🏗️ Architecture Overview
+## Architecture Overview
 
 When deploying with a reverse proxy:
 
@@ -19,7 +19,7 @@ Client (Phone Browser) ──[ HTTPS :443 ]──▶ Reverse Proxy (Caddy/Nginx)
 
 ---
 
-## ⚙️ Essential Environment Variables
+## Essential Environment Variables
 
 When running behind any reverse proxy, set these environment variables in your `docker-compose.yml` or `.env`:
 
@@ -36,7 +36,7 @@ environment:
 
 ---
 
-## 🔒 Configuration Examples
+## Configuration Examples
 
 ### 1. Caddy (Recommended)
 
@@ -162,7 +162,7 @@ Tailscale automatically provides a trusted HTTPS certificate for your `*.ts.net`
 
 ---
 
-## 🛡️ Direct LAN Access Without a Proxy
+## Direct LAN Access Without a Proxy
 
 If you don't run a reverse proxy and want to access Bindarr on your local home network (e.g. `https://192.168.1.50:3443`), Bindarr will automatically generate a self-signed TLS certificate on first start:
 

@@ -4,7 +4,7 @@ Running Bindarr in a Docker container is the recommended deployment method. It p
 
 ---
 
-## 🐳 Quick Start: Docker Compose
+## Quick Start: Docker Compose
 
 Create a `docker-compose.yml` file in your preferred directory:
 
@@ -45,7 +45,7 @@ docker compose logs -f
 
 ---
 
-## 🏷️ Docker Image Tags
+## Docker Image Tags
 
 The container image is published to GitHub Container Registry (`ghcr.io`):
 
@@ -58,7 +58,7 @@ The container image is published to GitHub Container Registry (`ghcr.io`):
 
 ---
 
-## 📁 Storage Volumes & Data Directory
+## Storage Volumes & Data Directory
 
 Bindarr stores all persistent data inside `/app/database` inside the container:
 
@@ -80,11 +80,11 @@ Bindarr stores all persistent data inside `/app/database` inside the container:
     └── server.key
 ```
 
-> ⚠️ **Important**: Always use a persistent named volume or bind mount for `/app/database`. If you mount only a single database file instead of the directory, catalog builds and automatic backups will not persist across container recreations.
+> **Important**: Always use a persistent named volume or bind mount for `/app/database`. If you mount only a single database file instead of the directory, catalog builds and automatic backups will not persist across container recreations.
 
 ---
 
-## ⚙️ Environment Variables Reference
+## Environment Variables Reference
 
 All environment variables are optional with sensible defaults:
 
@@ -108,7 +108,7 @@ All environment variables are optional with sensible defaults:
 
 ---
 
-## 🔄 Updating Bindarr
+## Updating Bindarr
 
 To upgrade to the latest release while preserving all collections, custom values, and scan catalogs:
 
@@ -121,7 +121,7 @@ Your database migrations and volume files will be automatically loaded and updat
 
 ---
 
-## 🩺 Container Health Check
+## Container Health Check
 
 The container includes a built-in Docker `HEALTHCHECK` that queries:
 

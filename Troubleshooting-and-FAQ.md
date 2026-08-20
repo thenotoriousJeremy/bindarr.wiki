@@ -4,9 +4,9 @@ Find solutions to common questions, installation issues, and runtime errors.
 
 ---
 
-## 📷 Camera & Scanning Issues
+## Camera & Scanning Issues
 
-### ❓ Error: "Camera not supported" or Camera button is disabled
+### Error: "Camera not supported" or Camera button is disabled
 
 - **Root Cause**: Web browsers enforce strict security restrictions and disable camera access on plain `http://` connections to remote IP addresses.
 - **Solution**:
@@ -15,7 +15,7 @@ Find solutions to common questions, installation issues, and runtime errors.
 
 ---
 
-### ❓ Browser shows "Your connection is not private" / SSL Warning
+### Browser shows "Your connection is not private" / SSL Warning
 
 - **Root Cause**: Bindarr generates a self-signed TLS certificate on first boot so that HTTPS works out of the box without requiring domain setup.
 - **Solution**:
@@ -25,7 +25,7 @@ Find solutions to common questions, installation issues, and runtime errors.
 
 ---
 
-### ❓ Error: `503 notBuilt` when scanning cards
+### Error: `503 notBuilt` when scanning cards
 
 - **Root Cause**: The neural network models (`cornelius.onnx`, `milo.onnx`) or scan catalogs have not yet been downloaded.
 - **Solution**:
@@ -40,7 +40,7 @@ Find solutions to common questions, installation issues, and runtime errors.
 
 ---
 
-### ❓ Scanner returns "Card not in catalog"
+### Scanner returns "Card not in catalog"
 
 - **Root Cause**: The card's artwork did not exceed the confidence gap floor (`GAP_FLOOR = 0.10`), or the card's set is not present in your built catalog.
 - **Solution**:
@@ -50,9 +50,9 @@ Find solutions to common questions, installation issues, and runtime errors.
 
 ---
 
-## 🔑 Authentication & Passwords
+## Authentication & Passwords
 
-### ❓ I forgot my Admin password. How can I reset it?
+### I forgot my Admin password. How can I reset it?
 
 - **Explanation**: Bindarr does not store plaintext passwords and has no self-service password recovery mechanism by default. The `DEFAULT_ADMIN_PASSWORD` variable is only applied when the `users` table is completely empty.
 - **Solution**:
@@ -65,9 +65,9 @@ Find solutions to common questions, installation issues, and runtime errors.
 
 ---
 
-## 🌐 Network, Proxies & CORS
+## Network, Proxies & CORS
 
-### ❓ Rate limiter blocks users when behind a reverse proxy
+### Rate limiter blocks users when behind a reverse proxy
 
 - **Root Cause**: Without `TRUST_PROXY=1`, all incoming requests appear to originate from the reverse proxy's internal IP address (e.g. `172.18.0.1`), causing all users to share a single rate-limit bucket.
 - **Solution**:
@@ -75,16 +75,16 @@ Find solutions to common questions, installation issues, and runtime errors.
 
 ---
 
-### ❓ Public collection share links display the wrong URL
+### Public collection share links display the wrong URL
 
 - **Solution**:
   - Set `PUBLIC_BASE_URL=https://cards.yourdomain.com` in your environment variables, or update the External Base URL in **Admin → Settings**.
 
 ---
 
-## 💰 Valuation & Pricing
+## Valuation & Pricing
 
-### ❓ Why do browsed cards show `$0.00` price?
+### Why do browsed cards show `$0.00` price?
 
 - **Explanation**: To avoid exhausting third-party API rate limits, Bindarr only sweeps daily prices for sets from which you currently own at least one card.
 - **Solution**:
@@ -92,9 +92,9 @@ Find solutions to common questions, installation issues, and runtime errors.
 
 ---
 
-## 📁 Storage & Arrangement
+## Storage & Arrangement
 
-### ❓ Drag-and-drop does not work on my phone or tablet
+### Drag-and-drop does not work on my phone or tablet
 
 - **Explanation**: Drag gestures on touch devices conflict with native swipe navigation.
 - **Solution**:

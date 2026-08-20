@@ -4,7 +4,7 @@ Bindarr stores all application data, user accounts, locations, cards, and custom
 
 ---
 
-## 🗄️ SQLite Architecture & WAL Mode
+## SQLite Architecture & WAL Mode
 
 Bindarr operates SQLite in **WAL (Write-Ahead Logging)** mode for high concurrency and performance. In WAL mode, three files coexist in the data directory:
 
@@ -12,11 +12,11 @@ Bindarr operates SQLite in **WAL (Write-Ahead Logging)** mode for high concurren
 2. `bindarr.db-wal` — The Write-Ahead Log containing recent uncommitted or uncheckpointed transactions.
 3. `bindarr.db-shm` — Shared-memory index for concurrent readers.
 
-> ⚠️ **Caution with Raw File Copies**: Never copy `bindarr.db` directly while the server is active without stopping the container or using Bindarr's automated backup engine. Doing so may result in missing transactions that are still buffered in the `-wal` file.
+> **Caution with Raw File Copies**: Never copy `bindarr.db` directly while the server is active without stopping the container or using Bindarr's automated backup engine. Doing so may result in missing transactions that are still buffered in the `-wal` file.
 
 ---
 
-## ⏰ Automated Rolling Backups
+## Automated Rolling Backups
 
 Bindarr includes a built-in automated backup scheduler that generates safe SQLite snapshots while the server is live and serving requests:
 
@@ -32,7 +32,7 @@ Administrators can navigate to **Admin → Backups** to:
 
 ---
 
-## 💾 Creating Manual Off-Site Backups
+## Creating Manual Off-Site Backups
 
 To create an off-site copy of your database using Docker:
 
@@ -61,7 +61,7 @@ docker exec bindarr sqlite3 /app/database/bindarr.db ".backup '/app/database/bac
 
 ---
 
-## 🔄 Restoring a Database
+## Restoring a Database
 
 To restore Bindarr from a backup snapshot:
 
@@ -84,7 +84,7 @@ To restore Bindarr from a backup snapshot:
 
 ---
 
-## 📤 In-App Collection Export & Import
+## In-App Collection Export & Import
 
 Individual users can also export and import their card collections without requiring server-level filesystem access:
 

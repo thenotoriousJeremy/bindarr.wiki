@@ -4,7 +4,7 @@ Bindarr offers comprehensive internationalization for both the **application use
 
 ---
 
-## 🌐 UI Language vs. Card Printing Language
+## UI Language vs. Card Printing Language
 
 It is important to distinguish between two distinct language concepts in Bindarr:
 
@@ -15,25 +15,25 @@ It is important to distinguish between two distinct language concepts in Bindarr
 
 ---
 
-## 🗣️ Supported UI Languages
+## Supported UI Languages
 
 Bindarr currently includes full community translations for **11 languages**:
 
-- 🇬🇧 English (`en`)
-- 🇧🇷 Brazilian Portuguese (`pt-BR`)
-- 🇫🇷 French (`fr`)
-- 🇩🇪 German (`de`)
-- 🇮🇹 Italian (`it`)
-- 🇯🇵 Japanese (`ja`)
-- 🇰🇷 Korean (`ko`)
-- 🇷🇺 Russian (`ru`)
-- 🇨🇳 Simplified Chinese (`zh-CN`)
-- 🇹🇼 Traditional Chinese (`zh-TW`)
-- 🇪🇸 Spanish (`es`)
+- English (`en`)
+- Brazilian Portuguese (`pt-BR`)
+- French (`fr`)
+- German (`de`)
+- Italian (`it`)
+- Japanese (`ja`)
+- Korean (`ko`)
+- Russian (`ru`)
+- Simplified Chinese (`zh-CN`)
+- Traditional Chinese (`zh-TW`)
+- Spanish (`es`)
 
 ---
 
-## 🎴 Dual-Name Card Printing Model
+## Dual-Name Card Printing Model
 
 Managing international trading cards presents a challenge: a Japanese collector may own a Japanese *Charizard* (リザードン), but wants to find it when searching "Charizard".
 
@@ -48,7 +48,7 @@ Bindarr solves this with a **Dual-Name Architecture**:
 
 ---
 
-## ✍️ Contributing UI Translations
+## Contributing UI Translations
 
 Adding or updating a UI translation is simple and requires no backend coding:
 

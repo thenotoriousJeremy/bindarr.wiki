@@ -4,7 +4,7 @@ Managing constructed decks across multiple binders and storage boxes is often cu
 
 ---
 
-## 🃏 Building & Analyzing Decks
+## Building & Analyzing Decks
 
 In the **Decks** tab, you can construct and analyze decks for Pokémon (Standard, Expanded, Unlimited) or Magic: The Gathering (Commander, Modern, Standard, Vintage, Legacy).
 
@@ -15,7 +15,7 @@ In the **Decks** tab, you can construct and analyze decks for Pokémon (Standard
 
 ---
 
-## 📦 The Physical Checkout Workflow
+## The Physical Checkout Workflow
 
 When you want to assemble a deck to take to a tournament or game night, you **Check Out** the deck:
 
@@ -38,7 +38,7 @@ Checking out a card **does not remove or shift its database position** in your b
 
 ---
 
-## 🧭 The Checkout Locator Wizard
+## The Checkout Locator Wizard
 
 Clicking **Check Out** opens the interactive **Checkout Locator Modal** (`GET /api/decks/:id/locations`):
 
@@ -49,7 +49,7 @@ Clicking **Check Out** opens the interactive **Checkout Locator Modal** (`GET /a
 
 ---
 
-## 🛑 "In Play" Status in Collection & Binders
+## "In Play" Status in Collection & Binders
 
 While a deck is checked out:
 - Any physical card copies allocated to the deck display an **"In Play"** badge in the Collection view and Binder grids.
@@ -58,7 +58,7 @@ While a deck is checked out:
 
 ---
 
-## 🔄 Deck Check-In & Return
+## Deck Check-In & Return
 
 When you return home from your game night:
 

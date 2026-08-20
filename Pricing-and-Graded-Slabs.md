@@ -4,7 +4,7 @@ Bindarr provides automated market valuation for raw cards as well as comprehensi
 
 ---
 
-## 📊 Market Price Providers
+## Market Price Providers
 
 Bindarr fetches live market pricing from industry-standard pricing services tailored to each game and language:
 
@@ -17,7 +17,7 @@ Bindarr fetches live market pricing from industry-standard pricing services tail
 
 ---
 
-## 💱 Multi-Currency Architecture
+## Multi-Currency Architecture
 
 Marketplaces quote cards in different currencies (USD on TCGplayer vs EUR on Cardmarket). 
 
@@ -29,14 +29,14 @@ In the dashboard, prices display with their native currency symbol (`$4.50`, `�
 
 ---
 
-## 🔄 Automated Price Sweeps
+## Automated Price Sweeps
 
 - **Owned Sets Scope**: To respect external provider rate limits, Bindarr's daily price sweep updates sets from which you currently own cards.
 - **Unowned Sets**: When browsing an unowned set in the search tab, prices may show as `$0.00` until a card from that set is added to your collection or refreshed.
 
 ---
 
-## 💎 Graded Slab Tracking & Valuation
+## Graded Slab Tracking & Valuation
 
 Raw market prices represent ungraded cards. High-grade slabs (e.g. PSA 10, BGS 9.5) often command significant premiums. Bindarr lets you track and price every graded copy individually.
 

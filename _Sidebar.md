@@ -1,17 +1,17 @@
-### 📖 Overview
+### Overview
 - **[Home](Home)**
 - **[Getting Started](Getting-Started)**
 
 ---
 
-### 🚀 Installation & Deployment
+### Installation & Deployment
 - **[Docker Installation](Installation-Docker)**
 - **[Bare Metal & Binaries](Installation-Bare-Metal)**
 - **[Reverse Proxy & HTTPS](Reverse-Proxy-and-HTTPS)**
 
 ---
 
-### 🎯 Features & Guides
+### Features & Guides
 - **[Card Scanning & Vision](Card-Scanning-and-Computer-Vision)**
 - **[Physical Storage & Binders](Physical-Storage-and-Binders)**
 - **[Deck Builder & Checkout](Deck-Builder-and-Checkout)**
@@ -20,7 +20,7 @@
 
 ---
 
-### ⚙️ Administration & Tools
+### Administration & Tools
 - **[User Management & Auth](User-Management-and-Security)**
 - **[Backup & Restore](Backup-and-Restore)**
 - **[REST API Reference](API-Reference)**
@@ -29,7 +29,7 @@
 
 ---
 
-### 🔗 External Links
+### External Links
 - [Live Demo](https://thenotoriousjeremy.github.io/bindarr/)
 - [GitHub Repo](https://github.com/thenotoriousJeremy/bindarr)
 - [Releases](https://github.com/thenotoriousJeremy/bindarr/releases)

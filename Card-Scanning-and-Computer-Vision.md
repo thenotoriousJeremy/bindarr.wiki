@@ -4,7 +4,7 @@ Bindarr features an instant, image-based identification system for **Pokémon** 
 
 ---
 
-## 🧠 How the Pipeline Works
+## How the Pipeline Works
 
 The identification process splits computational work between the client browser and the server:
 
@@ -39,7 +39,7 @@ The identification process splits computational work between the client browser 
 
 ---
 
-## 📥 Fetching the Neural Network Models
+## Fetching the Neural Network Models
 
 Because Cornelius and Milo are licensed under **AGPL-3.0** (developed by [HanClinto](https://huggingface.co/HanClinto)), while Bindarr is licensed under **MIT**, they are not bundled directly inside the Docker image.
 
@@ -57,7 +57,7 @@ Restart the container after downloading. If the models are missing, the server l
 
 ---
 
-## 📚 Managing & Building Catalogs
+## Managing & Building Catalogs
 
 A **Catalog** is a precomputed index of 128-d visual embeddings for every card in a specific game and language.
 
@@ -80,11 +80,11 @@ You can build or rebuild catalogs for any game and language (e.g. Japanese Poké
    - **Phase 1: Cache Card Data**: Walks the provider API (Scryfall, Pokémon TCG API, or TCGdex) to index set lists and card metadata into the local database.
    - **Phase 2: Generate Embeddings**: Downloads high-resolution card artwork and generates 128-d Milo embeddings into `milo-<game>-<lang>-local.bin`.
 
-> 💡 **Build Resilience**: Catalog builds are fully resumable. If you cancel or interrupt a build, previously embedded cards are preserved.
+> **Build Resilience**: Catalog builds are fully resumable. If you cancel or interrupt a build, previously embedded cards are preserved.
 
 ---
 
-## 🎯 Scoped Scanning (Pinning Sets)
+## Scoped Scanning (Pinning Sets)
 
 While Bindarr can identify a card across the entire 25,000+ card catalog, you can also **pin a specific set** in the scanner UI.
 
@@ -93,7 +93,7 @@ While Bindarr can identify a card across the entire 25,000+ card catalog, you ca
 
 ---
 
-## 🛡️ Stranger Rejection & the Gap Floor (`CV_SCAN_GAP`)
+## Stranger Rejection & the Gap Floor (`CV_SCAN_GAP`)
 
 A standard cosine similarity sweep will always return the closest mathematical match—even if you hold up a credit card or a card not present in the catalog.
 
@@ -105,7 +105,7 @@ To prevent false positives, Bindarr uses a **Gap Floor** (`GAP_FLOOR`, configura
 
 ---
 
-## 🌐 Multi-Language Scanning Fallbacks
+## Multi-Language Scanning Fallbacks
 
 Card artwork is identical across language printings, but API data coverage for non-English sets varies across upstream providers (for example, TCGdex covers only a portion of historical Japanese sets).
 

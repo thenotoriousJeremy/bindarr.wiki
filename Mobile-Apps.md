@@ -4,7 +4,7 @@ Bindarr offers native mobile applications for iOS and Android, wrapping the full
 
 ---
 
-## 📱 Features on Mobile
+## Features on Mobile
 
 - **Instant Hardware Camera Scanning**: High-framerate camera feed with real-time card corner tracking.
 - **Native Network Routing**: Uses `CapacitorHttp` to route API requests directly through native device networking, sidestepping WebView CORS restrictions.
@@ -13,7 +13,7 @@ Bindarr offers native mobile applications for iOS and Android, wrapping the full
 
 ---
 
-## 📲 Installing the Mobile Apps
+## Installing the Mobile Apps
 
 ### Android Installation
 
@@ -36,7 +36,7 @@ Due to Apple App Store restrictions on self-hosted servers, iOS builds are distr
 
 ---
 
-## 🔌 Connecting to Your Server
+## Connecting to Your Server
 
 When you open the native mobile app for the first time:
 
@@ -47,11 +47,11 @@ When you open the native mobile app for the first time:
 3. Tap **Connect**.
 4. Log in with your standard Bindarr user account.
 
-> 💡 **Changing the Server URL**: You can change your server URL at any time by tapping **Change Server** at the bottom of the login screen or under **Settings**.
+> **Changing the Server URL**: You can change your server URL at any time by tapping **Change Server** at the bottom of the login screen or under **Settings**.
 
 ---
 
-## 🛠️ Building the Mobile Apps Locally
+## Building the Mobile Apps Locally
 
 If you wish to compile the native apps yourself using Android Studio or Xcode:
 
