@@ -65,11 +65,12 @@ Bindarr's built-in self-signed certificate (`HTTPS_PORT` set, no `SSL_CERT_PATH`
 
 ## Running on the Phone Only ("This device")
 
-Pick **This device** on the sign-in screen and the app runs Bindarr's own backend on the phone: no server, no account to sign in to. A few things need a server and say so: share links, other accounts and SSO, server backups, contributed card art and binder artwork, notifications, and scanning Lorcana cards.
+Pick **This device** on the sign-in screen and the app runs Bindarr's own backend on the phone: no server, no account to sign in to. A few things need a server and say so: share links, other accounts and SSO, trades with other members, server backups, contributed card art and binder artwork, and notifications.
 
-- **Scanning** Magic and Pokémon cards needs a one-time download (Add Cards → Scan): about 8 MB of models plus the game's catalog (Magic about 56 MB, Pokémon about 13 MB). It needs iOS 16.4 or later on an iPhone. The scan data is kept out of your phone's backups, since it can be downloaded again.
-- **Prices** refresh while the app is open. Pokémon prices come from TCGCSV, which the phone syncs at most once a week to spare your data plan.
-- **Backups**: Settings → Collection Backup & Data → **Export full backup** saves everything through the share sheet. The same file restores on a Bindarr server, which is how a collection moves off the phone.
+- **Scanning** needs a one-time download per game (Add Cards → Scan): about 8 MB of models plus that game's catalog. The catalogs are Bindarr's own, rebuilt every week (Magic about 33 MB, Pokémon about 8 MB, the other games smaller). After that the app checks once a day and downloads only the week's new cards. If Bindarr's catalogs can't be reached, Magic, Pokémon and Yu-Gi-Oh! fall back to the model author's older catalogs. Scanning needs iOS 16.4 or later on an iPhone. The scan data is kept out of your phone's backups, since it can be downloaded again.
+- **Prices** refresh while the app is open. Pokémon prices, and every card of Yu-Gi-Oh!, One Piece, Digimon, Flesh and Blood, Star Wars: Unlimited and the Gundam Card Game, come from TCGplayer's catalogue (TCGCSV). The phone syncs it at most once a week to spare your data plan. The first time you turn on one of those games, the download runs in the background, and its cards appear when it finishes.
+- **Trades**: deals with people outside Bindarr can be recorded on the phone, and they move the cards in or out of your collection. Trades and gifts between members need a server.
+- **Backups**: Settings → Collection Backup & Data → **Export full backup** saves everything through the share sheet, outside deals included. The same file restores on a Bindarr server, which is how a collection moves off the phone.
 
 ---
 
